@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versionCode": 38,
-  "versionName": "1.1.36",
-  "notes": "修复Windows桌面端自更新ShellExecute脱离进程与robocopy替换覆盖，新增真实百分比进度条与按钮进度",
-  "apkUrl": "https://github.com/wx15555002074-coder/software-releases/releases/download/v1.1.36-38/latest.apk.enc",
+  "versionCode": 39,
+  "versionName": "2.0.0",
+  "notes": "Android 端全面重构为纯原生 Kotlin/Compose 架构（v2.0.0），安装包减半并无缝兼容旧版覆盖升级、历史统计与自更新私钥",
+  "apkUrl": "https://github.com/wx15555002074-coder/software-releases/releases/download/v2.0.0-39/latest.apk.enc",
   "algorithm": "AES-256-GCM+RSA-OAEP-SHA256",
   "aad": "content-collector-update-v1",
-  "nonce": "kZByTogfFjkJNzbv",
-  "wrappedKey": "elhUSVQpHJOCoa8o+G0fFcHwAtoqm48vkYGsXEvCncVAtReKdmHigI2sQ1QtJb9MjdDfaoeJR79AYQHpqrhjNPl5dv5a5tUPbgC7lcoRy2G3RtgvbRbT3DnRxYl0M875pzACWuM1H46SyQ+U4Xhrp3SqZ6lrizCnZ0+1A2PtQliQUXXd1TgCytDG33TqUJB6E9Pc/7iLmoO4t+wBMai/jZfinXgh2MpamfmPPr0dP9YfPgRXgH9BUSwZ3K4Xcurj0T2PjfuIumfUhVA0DGaf6bFJXXfzcxS3m+lXoN01RPAavLurNcNg5gtaMyn87vOyQOzuTIFecjQmE1TqOPYIjBPB+MVpKL7XmK9jyv5dFHxTPeyfLy+27xNi1b7QhfOCVipV7TiTF9R9sVAVuxhb2LZksSzoVAK549LxGLHN+lhwfAKqv//27+1PmAQPg4+JQ45lvBlcVVta4wSdp68zHRHJBpSaLlYecDthtemRSPcbfMJXfURiyjCLrwVyXIsK",
-  "encryptedSha256": "49a2d1b00839bbe260598b211f2c91d14890bae2dcb5ffe33864e5892e548f67",
-  "apkSha256": "9fce54b21677d71d11debdbe130de25401882f4ee1e8fc12b7a2df32e89e2430",
-  "encryptedBytes": 37459794,
-  "createdAt": "2026-11-28T15:02:02.399984Z"
+  "nonce": "QaDe0+9RN6KgcdHK",
+  "wrappedKey": "m8tL6lpaRp2SAP/UQl5nkJISYhS+TyG1K/82DHSsOxOKGlJzK7eCuL4n/VuX4T9uwO1GEQLlvWTrvBpYtqOMlVir7JtnUEoJeNmWKFOlxeKakuq8GfGQ0B6sFkXkvqz0INxdaTnzi+hESg7aLDXJPbyIvME8wsAlYaba0PVu37jNmxH3cx9tul1FOKKj0cSJdfoIiORIhndL6tLATfjcg9HlIQcl9u58TYQWmu7bPbHYFnuuyE8eq73KxcjbjfpTyzP63yow1cC/PX9Ncaz+iXUoPEG2ir6RxQ1OKQWJLr19+6O7ePqT9MgUt3bd8w05C6KfChj6Zp7umQvGzPFopAteHbMd2H/h+9DRr2WTmyXYgrQhvKBMjfxYXn8qWTXzFzHD8CXQZKLiXcAubp0USjvA3w/afAXyZ0inCVk1Z06nv0ocO0vxdUQhufCrTN1TQcx9pjVeTUB1PHDrTntgmlC9utP2J8sDw5rGi7O9LtqUMmgXpFN6pdFDjahLTPH7",
+  "encryptedSha256": "13c15c790610f90819a59d18cf0f8f67e5950a8706fef2b2f7f22df2d28d55ae",
+  "apkSha256": "cd5579bcaa9895b4be28cc523dbda51fecee439fbba69c04b07c3f837ce52629",
+  "encryptedBytes": 15915879,
+  "createdAt": "2026-12-31T18:34:10.148056Z"
 }
